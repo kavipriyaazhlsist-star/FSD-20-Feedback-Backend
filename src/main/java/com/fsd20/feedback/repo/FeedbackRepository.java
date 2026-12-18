@@ -1,0 +1,1 @@
+package com.fsd20.feedback.repo; import com.fsd20.feedback.model.Feedback; import org.springframework.data.mongodb.repository.MongoRepository; import java.util.List; public interface FeedbackRepository extends MongoRepository<Feedback,String>{List<Feedback> findByUserIdOrderByCreatedAtDesc(String userId); List<Feedback> findAllByOrderByCreatedAtDesc();}
